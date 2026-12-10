@@ -1,8 +1,8 @@
 {
-  "kode": 3,
-  "fil": "kode-3.jar",
-  "signatur": "BOh6LsqOgsoTgHBbJLUBDU6YXuXjpYj/mrne+YTihHkvvey4MwP0v0xilbaNxiBlSG++AEOjJG4c854p5NBaDw==",
-  "msi": "0.26.5",
-  "tid": "2026-12-10T12:05:22+01:00",
-  "hvad": "Feedback-knap i Indstillinger (e-mail-kladde) og stednavn og tandhjul i vinduets topbjælke"
+  "kode": 4,
+  "fil": "kode-4.jar",
+  "signatur": "UrqOmyarFFygvS7b3dkV/s1EwMPDfD8/6O2D5/xSZYt7b/AN0yfif0GeCv1fc4dv7S/EQkW8cyVYqI36Ox6hDg==",
+  "msi": "0.27.5",
+  "tid": "2026-12-10T12:13:43+01:00",
+  "hvad": "Lige stor afstand mellem de tre grafer"
 }
