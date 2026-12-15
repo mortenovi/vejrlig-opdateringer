@@ -1,8 +1,8 @@
 {
-  "kode": 2,
-  "fil": "kode-2.jar",
-  "signatur": "hmUBx87HgwBhcu3t9IYqRLaFjzCYKMc7jX6uRdmbFxt0fXQ9l3Ze3PKQI4J9+yYuCeihwvy5Of8Rn6aQygizDQ==",
-  "msi": "0.30.5",
-  "tid": "2026-12-14T22:25:42+01:00",
-  "hvad": "Tandhjulet og side-prikkerne dækker ikke længere indholdet (0.30)"
+  "kode": 3,
+  "fil": "kode-3.jar",
+  "signatur": "QgvWODCDauddgGovw1qFvGWYsv2p3cBK4NWOSHefRilgZ7GoqGct/W2AMPgMS5GZjBdUDYCe1QAwNASrN8AlCA==",
+  "msi": "0.31.5",
+  "tid": "2026-12-15T21:35:58+01:00",
+  "hvad": "Graferne for temperatur og vind har fuld højde, når elprisen er slået fra"
 }
