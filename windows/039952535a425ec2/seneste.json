@@ -1,8 +1,8 @@
 {
-  "kode": 3,
-  "fil": "kode-3.jar",
-  "signatur": "QgvWODCDauddgGovw1qFvGWYsv2p3cBK4NWOSHefRilgZ7GoqGct/W2AMPgMS5GZjBdUDYCe1QAwNASrN8AlCA==",
-  "msi": "0.31.5",
-  "tid": "2026-12-15T21:35:58+01:00",
-  "hvad": "Graferne for temperatur og vind har fuld højde, når elprisen er slået fra"
+  "kode": 4,
+  "fil": "kode-4.jar",
+  "signatur": "pk86mf1yab/RMSPxYcHhI7Y4L4+P9NE50KDAff/h+6L0FoGD1Y9+tMU1RCaZKae9LqydCNBQ1EndWmOhcQg0Ag==",
+  "msi": "0.32.5",
+  "tid": "2026-12-16T08:02:18+01:00",
+  "hvad": "Vejret vises med det samme, når du skifter by"
 }
