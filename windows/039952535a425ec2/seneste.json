@@ -1,8 +1,8 @@
 {
-  "kode": 4,
-  "fil": "kode-4.jar",
-  "signatur": "pk86mf1yab/RMSPxYcHhI7Y4L4+P9NE50KDAff/h+6L0FoGD1Y9+tMU1RCaZKae9LqydCNBQ1EndWmOhcQg0Ag==",
-  "msi": "0.32.5",
-  "tid": "2026-12-16T08:02:18+01:00",
-  "hvad": "Vejret vises med det samme, når du skifter by"
+  "kode": 5,
+  "fil": "kode-5.jar",
+  "signatur": "7Yq2+jwiqo4yxjeuu7J7iAUXN0NBhuMtEkViEr1BMsOtDRpjhH4ybN/C7iwnWEgPopOMU8IT54uX1AL5RslmCQ==",
+  "msi": "0.33.5",
+  "tid": "2026-12-16T10:06:27+01:00",
+  "hvad": "Teksten under graferne har mindre luft omkring sig (0.33)"
 }
